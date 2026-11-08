@@ -17,7 +17,7 @@
 - เปิดครั้งแรก: อนุญาตการแจ้งเตือน และปิดการประหยัดแบตให้ LumiDash เกมจะได้เล่นต่อตอนล็อกจอ
 - โปรแกรมมี 3 ภาษา: ไทย English 繁體中文 เปลี่ยนได้ที่ ตั้งค่า › ทั่วไป › "ภาษา · Language · 語言"
 - login ด้วย Google ทำในเบราว์เซอร์ของเครื่อง เสร็จแล้วจะกลับเข้า LumiDash เอง (ถ้าเบราว์เซอร์ถามว่าจะเปิด LumiDash ไหม ให้กดเปิด)
-- ติดตั้งแล้ว LumiDash อัปเดตตัวเองเมื่อมีเวอร์ชันใหม่ (ถามก่อนทุกครั้ง ครั้งแรกเครื่องจะให้อนุญาต LumiDash ติดตั้งแอป)
+- มีเวอร์ชันใหม่ LumiDash จะบอก กด "อัปเดต" แล้วเบราว์เซอร์จะโหลดไฟล์ใหม่ แตะไฟล์นั้นเพื่อติดตั้งทับ ล็อกอินยังอยู่ครบ
 - ตัวนี้เปิดเกมผ่านลิงก์ชวนเพื่อนของคนที่ส่งโปรแกรมให้ (เหมือนกดลิงก์ "ชวนเพื่อน" ของเกม)
 
 มีปัญหาหรือสงสัย ถามคนที่ส่งโปรแกรมนี้ให้ ไม่ใช่ทีมงานเกม
@@ -37,7 +37,7 @@ Here are LumiDash's installer and update files for Android phones and tablets. T
 - The first time: allow notifications, and turn off battery saving for LumiDash, so the game goes on with the screen locked
 - LumiDash speaks Thai, English and Traditional Chinese: Settings › General › "ภาษา · Language · 語言"
 - Logging in with Google happens in the phone's browser, which then brings you back to LumiDash (if it asks whether to open LumiDash, say yes)
-- Once installed, LumiDash updates itself when there's a new version (it asks first, every time; the first time, the phone asks you to let LumiDash install apps)
+- When there's a new version, LumiDash tells you: press "Update", your browser downloads it, then tap the file to install it over the old one (your logins stay)
 - This version opens the game through the invite link of whoever gave it to you (as the game's own invite link does)
 
 Questions or problems: ask the person who gave you this program, not the game's staff.
@@ -57,7 +57,7 @@ LumiDash 是粉絲自製的 Lumivara Online 多帳號程式，非官方，與遊
 - 第一次開啟時：允許通知，並為 LumiDash 關閉省電，鎖定螢幕時遊戲才會繼續
 - 程式有繁體中文：在「設定 › 一般 › ภาษา · Language · 語言」切換
 - 使用 Google 登入時，會在手機的瀏覽器完成，之後會回到 LumiDash（瀏覽器詢問是否開啟 LumiDash 時，請按開啟）
-- 安裝後有新版本時，LumiDash 會自己更新（每次都會先詢問；第一次手機會要你允許 LumiDash 安裝應用程式）
+- 有新版本時 LumiDash 會通知你：按「更新」，瀏覽器會下載新版本，再點下載好的檔案安裝在舊版上（登入資料會保留）
 - 這個版本會透過把程式傳給你的人的邀請連結開啟遊戲（和點遊戲裡的邀請好友連結一樣）
 
 有問題請問把程式傳給你的人，不是遊戲的工作人員
